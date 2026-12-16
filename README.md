@@ -126,14 +126,13 @@ docker compose down
 
 The model is organized into these areas:
 
-- **Inventory:** `Vehicle`, `VehicleImage`, `Equipment`, `Maintenance`, and
+- **Inventory:** `Vehicle`, `Equipment`, `Maintenance`, and
   vehicle categories/statuses.
 - **Organization:** `Agency`, `Employee`, and employee roles.
 - **Customer:** `Customer`.
 - **Rental:** `Reservation`, `Contract`, and reservation statuses.
 - **Billing:** `Payment` and payment methods.
-- **Shared domain types:** `BaseEntity`, `Person`, `EmailAddress`,
-  `MonetaryAmount`, and domain validation exceptions.
+- **Shared domain types:** `BaseEntity`, `Person`.
 
 Entity relationship fetch and cascade decisions are documented in
 [`docs/fetch-strategy.md`](docs/fetch-strategy.md). Authentication and
